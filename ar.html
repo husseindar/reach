@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greyfield</title>
+<meta name="description" content="Greyfield: أداة لتوريد البضائع بالجملة وشرائها لبيعها عبر Amazon FBA، خطّط لها حسين درويش وبناها بتوجيه وكلاء برمجة بالذكاء الاصطناعي.">
+<link rel="alternate" hreflang="en-GB" href="https://husseindar.github.io/reach/">
+<link rel="alternate" hreflang="ar" href="https://husseindar.github.io/reach/ar.html">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f1f1f1; --surface: #ffffff; --line: #d4d4d4;
+    --text: #303030; --mute: #616161; --accent: #005bd3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a; --surface: #242424; --line: #474747;
+      --text: #e3e3e3; --mute: #ababab; --accent: #7cb8ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.8 system-ui, -apple-system, "Segoe UI", "Noto Sans Arabic", Tahoma, Roboto, sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+  main { max-width: 780px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 2rem; font-weight: 600; line-height: 1.25; margin: 0 0 6px; }
+  .sub { color: var(--mute); margin: 0 0 32px; }
+  h2 { font-size: 1.2rem; font-weight: 600; line-height: 1.4; margin: 36px 0 8px; color: var(--accent); }
+  h1, h2 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  ul { padding-inline-start: 1.2em; padding-inline-end: 0; }
+  li { margin: 6px 0; }
+  figure { margin: 24px 0; }
+  figure img {
+    width: 100%; height: auto; background: var(--surface);
+    border: 1px solid var(--line); border-radius: 8px; display: block;
+  }
+  figure.phone { max-width: 320px; }
+  figcaption { color: var(--mute); font-size: 0.9rem; margin-top: 8px; }
+  .note {
+    border-inline-start: 3px solid var(--line); padding-block: 4px; padding-inline: 12px 0;
+    color: var(--mute); font-size: 0.95rem;
+  }
+  footer { margin-top: 48px; color: var(--mute); font-size: 0.9rem; }
+  .lang { margin: 0 0 16px; text-align: end; font-size: 0.95rem; }
+  .lang a { color: var(--accent); text-decoration: none; }
+  @media (hover: hover) { .lang a:hover { text-decoration: underline; } }
+  .size { color: var(--mute); font-size: 0.95rem; }
+</style>
+</head>
+<body>
+<main>
+  <p class="lang"><a href="./" lang="en-GB" hreflang="en-GB">English</a></p>
+  <h1>Greyfield</h1>
+  <p class="sub">أداة لتوريد البضائع بالجملة وشرائها لبيعها عبر Amazon FBA. مشروع شخصي لحسين درويش، من تشرين الأول/أكتوبر 2026 حتى الآن.</p>
+
+  <h2>ما الذي تفعله</h2>
+  <p>تتولّى Greyfield جانب الشراء في نشاط تجاري صغير لإعادة البيع عبر Amazon FBA. فهي تعثر على تجّار الجملة في المملكة المتحدة الجديرين بالتواصل معهم، وتقرأ قوائم أسعارهم، وتطابق كل بند عبر الباركود مع صفحته على Amazon، وتحكم على ما إذا كان البند يستحق الشراء: الربح بعد كل رسوم Amazon وضريبة القيمة المضافة، ومن يملك صندوق الشراء (Buy Box)، وعدد البائعين المنافسين، والكمية التي ينبغي إعادة طلبها.</p>
+  <p>الحكم في الشراء حكمي أنا، من سنتين في إدارة حسابات Amazon. خطّطتُ للأداة ووضعتُ مواصفاتها، ثم بنيتُها بتوجيه وكلاء برمجة بالذكاء الاصطناعي. كل رسالة بريد إلكتروني إلى مورّد، وكل طلبية، وكل تغيير على Amazon ينتظر موافقتي.</p>
+
+  <h2>أين وصلت</h2>
+  <ul>
+    <li>العثور على 3,093 تاجر جملة محتملًا في المملكة المتحدة ومراجعة 157 منهم (131 مؤكَّدًا)؛ ومراسلة 59 وتلقّي ردود من 37.</li>
+    <li>قراءة 63 قائمة أسعار من الموردين (54,700 بند) ومطابقتها عبر الباركود مع 145,000 صفحة منتج على Amazon.</li>
+    <li>إدراج أول عرض على Amazon في 6 تشرين الثاني/نوفمبر 2026، وقد سُحب بعد ذلك. لا مبيعات حتى الآن: الأداة مبنية، والنشاط التجاري ما زال يفتح حساباته التجارية.</li>
+  </ul>
+
+  <h2>كيف بُنيت</h2>
+  <p>أنا من يحدّد الأولويات ويكتب كل مهمة: ما الغرض منها وكيف سنعرف أنها نجحت. يبنيها وكلاء برمجة بالذكاء الاصطناعي مع اختبارات آلية، وتتحقّق مراجعة مستقلة من العمل مقارنةً بالمهمة. وعلى الوكيل أن يتوقّف ويسألني قبل إضعاف اختبار، أو اتخاذ إجراء لا يمكن التراجع عنه، أو تجاوز نطاق مهمته، أو تجاوز شيفرة تناقض المهمة. يعمل التطبيق محليًا خلف تسجيل دخول في برنامجين — صفحات الويب وعمّال الخلفية — مع أرقام محسوبة مسبقًا كي تبقى الصفحات سريعة، ونسخ احتياطية مشفّرة خارج الجهاز، وإصدارات تتراجع تلقائيًا إذا فشل أي فحص.</p>
+  <p class="size">526 مهمة منجزة، و9,500 اختبار آلي، و135 جدولًا في SQLite، و11 خدمة خارجية لكلٍّ منها بديل للاختبار.</p>
+
+  <h2>لقطات الشاشة</h2>
+  <p class="note">تستخدم هذه اللقطات بيانات نموذجية مختلَقة: كل شركة وعلامة تجارية وسعر ورقم فيها مختلَق لأغراض الاختبار. أما كيف تعثر الأداة على تجّار الجملة وما هي قواعد الشراء فيها فيبقيان خاصَّين. واجهة التطبيق باللغة الإنجليزية، لذا تَرِد أسماء الصفحات بالإنجليزية بين قوسين.</p>
+
+  <figure>
+    <img src="img/01-today.png" width="1280" height="874" alt="صفحة اليوم (Today) بالوضع الداكن: تبويبات التنقّل العلوية مع أعداد العناصر، وشارة حمراء لخمسة أعطال في الصحة، وأربع عشرة قائمة عمل منتظرة من الردود والمتابعات مرورًا بالمطابقة وتحديث Keepa والمطالبات وطلبات الموافقة.">
+    <figcaption>اليوم (Today): كل قائمة تنتظر قرارًا، مع الأعداد عبر التبويبات وإبراز الأعطال بالأحمر في الشريط العلوي.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/02-buy-list.png" width="1280" height="900" alt="صفحة الشراء (Buy) بالوضع الداكن: خمسة بنود في قائمة الشراء بربح شهري 631 جنيهًا، يعرض كل بند التكلفة وسعر صندوق الشراء والربح للوحدة والعائد على الاستثمار والربح الشهري وعلامات مثل انخفاض التكلفة 23% وقرب نفاد المخزون، مع شريط سلة مثبّت في الأسفل لبندين بقيمة 147.84 جنيهًا." loading="lazy">
+    <figcaption>قائمة الشراء (Buy List): البنود التي تجتاز قواعد الشراء، مع الربح بعد الرسوم وتغيّرات التكلفة وحالة التقييد وسلة مفتوحة مثبّتة في الأسفل. وتُعَدّ القراءات الفاشلة بجانب العنوان ولا تُخفى.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/03-targets.png" width="1280" height="580" alt="صفحة الأهداف (Targets) ضمن التواصل بالوضع الداكن: فلاتر لحالات الأهداف، وصف هدف مصنّف يجتاز الفحوصات الستة الآلية مع ترتيبه وأزرار لفتح النموذج أو تسجيل التقديم أو التخطي، وأقسام ملخّص مطوية أسفله." loading="lazy">
+    <figcaption>الأهداف (Targets): تجّار الجملة المرشّحون في المملكة المتحدة مصنَّفين ومُفلترين حسب الفحوصات الآلية، جاهزين للفتح أو تسجيل التقديم أو التخطي.</figcaption>
+  </figure>
+  <figure class="phone">
+    <img src="img/04-phone.png" width="780" height="1688" alt="صفحة اليوم (Today) على الهاتف بالوضع الداكن: قوائم العمل المنتظرة نفسها في عمود واحد مع أزرار فتح بعرض كامل وتبويبات التنقّل الأربعة مثبّتة في الأسفل." loading="lazy">
+    <figcaption>التطبيق نفسه على الهاتف، أصل إليه عبر شبكتي الخاصة.</figcaption>
+  </figure>
+
+  <footer>شيفرة الأداة خاصة.</footer>
+</main>
+</body>
+</html>
