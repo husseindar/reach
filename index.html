@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greyfield</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f1f1f1; --surface: #ffffff; --line: #d4d4d4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a; --surface: #242424; --line: #474747;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); }
+  main { max-width: 780px; margin: 0 auto; padding: 48px 16px 64px; }
+  figure { margin: 24px 0; }
+  figure:first-child { margin-top: 0; }
+  figure:last-child { margin-bottom: 0; }
+  figure img {
+    width: 100%; height: auto; background: var(--surface);
+    border: 1px solid var(--line); border-radius: 8px; display: block;
+  }
+  figure.phone { max-width: 320px; }
+</style>
+</head>
+<body>
+<main>
+  <figure>
+    <img src="img/01-today.png" width="1280" height="1582" alt="">
+  </figure>
+  <figure>
+    <img src="img/02-buy-list.png" width="1280" height="1837" alt="" loading="lazy">
+  </figure>
+  <figure>
+    <img src="img/03-targets.png" width="1280" height="1281" alt="" loading="lazy">
+  </figure>
+  <figure class="phone">
+    <img src="img/04-phone.png" width="780" height="1688" alt="" loading="lazy">
+  </figure>
+</main>
+</body>
+</html>
